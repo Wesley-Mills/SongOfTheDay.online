@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Song Of The Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+        background-color: #1C1D21;
+        margin: 0;
+        }
+    .top-bar {
+        display: flex;
+        width: 100%;
+    }
+    .bar-section {
+        flex: 1;
+        padding: 10px;
+        color: white;
+        text-align: center;
+    }
+    .color-1 { background-color: #D14081; }
+    .color-2 { background-color: coral; }
+    .color-3 { background-color: #17171b; }
+
+    .ubuntu-regular {
+        font-family: "Ubuntu", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        color: white;
+    }
+    .page-title {
+        font-family: "Ubuntu", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: coral;
+    }
+    .main-column {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+    .header-row {
+        display: flex;
+        align-content: flex-start;
+    }
+    .flex-item {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding-bottom: 5px;
+        gap: 6px;
+    }
+    .form-formatting {
+        display: flex;
+        max-width: 450px;
+        margin: 0 auto;
+        font-family: "Ubuntu", sans-serif;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .input-formatting {
+        border: 2px solid white;
+        border-radius: 4px;
+        font-family: "Ubuntu", sans-serif;
+        background-color: white;
+        text-align: center;
+        color: coral;
+    }
+    ::placeholder {
+        color: rgb(255 127 80 / 0.5);
+        opacity: 1;
+    }
+    ::-ms-input-placeholder {
+        color: white;
+    }
+    .box-container {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        list-style: none;
+        padding-left: 0;
+    }
+    .song-box {
+        display: flex;
+        min-width: 250px;
+        flex-direction: column;
+        border: 2px solid #27292e;
+        border-radius: 4px;
+        background-color: #27292e;
+    }
+</style>
+<body>
+  <header class="top-bar">
+        <div class="bar-section color-1"><a href="{{ url_for('login') }}" class="ubuntu-regular">login</a></div>
+        <div class="bar-section color-2"></div>
+        <div class="bar-section color-3"></div>
+  </header>
+  <div class="main-column">
+    <div class="flex-item">
+      <h1 class="page-title">Song Of The Day</h1>
+        <p class="ubuntu-regular" style="color:lightgrey">.online</p>
+    </div>
+      <h3 class="ubuntu-regular">Today</h3>
+      <div class="box-container">
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+          <div class="song-box">
+              <p class="ubuntu-regular" style="font-size: 11px; color: dimgrey">Username:</p>
+              <p class="ubuntu-regular" style="font-size: 11px; color: white">Song by Artist</p>
+          </div>
+      </div>
+  </div>
+</body>
+</html>
